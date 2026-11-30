@@ -38,7 +38,7 @@
     "random-word-slugs": "^0.1.7"
   },
   "devDependencies": {
-    "@skaldapp/configs": "^1.7.20",
+    "@skaldapp/configs": "^1.7.21",
     "@types/node": "^26.6.11",
     "ajv": "^8.20.0",
     "eslint": "^10.16.0",
